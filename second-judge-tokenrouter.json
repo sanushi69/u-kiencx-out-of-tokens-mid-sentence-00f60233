@@ -1,0 +1,43 @@
+{
+  "pairwise": {
+    "A": {
+      "wins": 7,
+      "beats": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "B": {
+      "wins": 5,
+      "beats": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "C": {
+      "wins": 4,
+      "beats": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "winner": "A",
+  "reasons": {
+    "A": "The self-truncating error message is the freshest meta angle and the punch lands exactly on the trailing dash.",
+    "B": "The ransom-note idea is funny but more familiar, and the fee arrives before the final beat.",
+    "C": "The auction angle is close to the ransom joke and feels less immediate on a blind first read."
+  },
+  "provider": "tokenrouter",
+  "model": "deepseek/deepseek-v4.1-flash-1017-free"
+}
